@@ -1,0 +1,29 @@
+Major releases (e.g. 1.12.0) are treated different from patch releases (e.g. 1.12.3). We would like to focus on building up complete and correct changelog content especially for patch releases. **Any user-facing change** between two patch releases must be reflected in `CHANGES.md`, in one of three sections:
+* "Notable changes"
+* "Fixed and improved"
+* "Security updates"
+
+### How to choose the section 
+
+* If you update a component with externally maintained release notes then this must be reflected in the _Notable changes_ section. In particular, when updating Mesos, Marathon, or the DC/OS UI please add a line of the format `Updated to [Mesos 1.5.1-dev](public-link-to-changelog-or-release-notes)` or update the existing line. This is also the method to choose when updating third-party components such as ZooKeeper, linking to external release notes.
+* For an individual well-defined bug fix or an improvement in DC/OS add a relevant entry to the _Fixed and improved_ section. Do this when changing parts of DC/OS that do not have externally maintained release notes. 
+* For a security-relevant change (such as a package bump or bug fix) please add an entry to the _Security updates_ section instead.
+
+### Format
+
+Individual entries must be separated by two newline characters, so that the Markdown source shows an empty line between entries:
+```
+* Entry with no newline characters. (DCOS_OSS_JIRA)
+<empty-line>
+* Another entry with no newline characters. (DCOS_OSS_JIRA_2)
+```
+
+Add new entries to the top of the existing content within a section. Each entry should be a proper English sentence, reflecting the change in easily comprehensible terms using the past tense. A JIRA ticket ID, if applicable, should be provided side-by-side with the entry as shown above.
+
+### What is (not) a user-facing change?
+
+As stated above, any user-facing change between patch releases must be accompanied with a CHANGES.md modification. But what is a user-facing change, and what is not one? In most of the cases this is very easy to determine. Let's go through two prominent special cases:
+* If your change addresses a bug that was reported by a user then your change certainly is a user-facing one and exactly the kind of change we would like to point out in the changelog. Nobrainer.
+* Another nobrainer: if you are exclusively adding or changing a test then this is not a user-facing change.
+
+Generally, it is helpful to think in terms of public and private interfaces. If your change modifies an implementation detail within DC/OS then not providing a changelog entry is the right choice (example: a pkgpanda-internal refactoring).
