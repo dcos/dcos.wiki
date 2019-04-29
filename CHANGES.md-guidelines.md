@@ -12,6 +12,7 @@ Major releases (e.g. 1.12.0) are treated different from patch releases (e.g. 1.1
 * If you update a component with externally maintained release notes then this must be reflected in the _Notable changes_ section. In particular, when updating Mesos, Marathon, or the DC/OS UI please add a line of the format `Updated to [Mesos 1.5.1-dev](public-link-to-changelog-or-release-notes)` or update the existing line. This is also the method to choose when updating third-party components such as ZooKeeper, linking to external release notes.
 * For an individual well-defined bug fix or an improvement in DC/OS add a relevant entry to the _Fixed and improved_ section. Do this when changing parts of DC/OS that do not have externally maintained release notes. 
 * For a security-relevant change (such as a package bump or bug fix) please add an entry to the _Security updates_ section instead.
+* If your patch adds a new DC/OS install-time configuration option then please explain so in the _Notable changes_ section ([example](https://github.com/dcos/dcos/blame/ba77808952a9db03cd75db0631ca42921390ca06/CHANGES.md#L18)).
 
 ### Format
 
