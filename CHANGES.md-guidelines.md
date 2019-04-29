@@ -1,4 +1,8 @@
-Major releases (e.g. 1.12.0) are treated different from patch releases (e.g. 1.12.3). We would like to focus on building up complete and correct changelog content especially for patch releases. **Any user-facing change** between two patch releases must be reflected in `CHANGES.md`, in one of three sections:
+Major releases (e.g. 1.12.0) are treated different from patch releases (e.g. 1.12.3). We would like to focus on building up complete and correct changelog content especially for patch releases. 
+
+## Patch releases
+
+**Any user-facing change** between two patch releases must be reflected in `CHANGES.md`, in one of three sections:
 * "Notable changes"
 * "Fixed and improved"
 * "Security updates"
@@ -27,3 +31,13 @@ As stated above, any user-facing change between patch releases must be accompani
 * Another nobrainer: if you are exclusively adding or changing a test then this is not a user-facing change.
 
 Generally, it is helpful to think in terms of public and private interfaces. If your change modifies an implementation detail within DC/OS then not providing a changelog entry is the right choice (example: a pkgpanda-internal refactoring).
+
+## Major releases
+
+For major releases (e.g. development towards 1.14.0) we would like to optimize for documenting 
+* breaking changes compared to the previous major release branch
+* major additions / features / improvements
+
+That is why there are only two sections to be filled, _Breaking changes_ and _What's new_.
+
+In case of a bug fix forward port into the development version of the next major release there is no need to mention this in the changelog of the major release. Example: a bug is fixed for the upcoming 1.12.3 release while 1.13.0 is still in development. As of common sense the same bug fix gets forward-ported into 1.13.0-dev. That very forward-port does not need to be accompanied by a changelog entry. It's _expected_ behavior for this bug fix to be included in 1.13.0. If it's not, it's a bug in itself and will be fixed with with a future 1.13.x release, accompanied with a relevant changelog entry.
