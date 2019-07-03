@@ -25,6 +25,8 @@ Individual entries must be separated by two newline characters, so that the Mark
 
 Add new entries to the top of the existing content within a section. Each entry should be a proper English sentence, reflecting the change in easily comprehensible terms using the past tense. A JIRA ticket ID, if applicable, should be provided side-by-side with the entry as shown above.
 
+If the entry describes a bug fix in response to a customer operations (COPS) ticket then please also add the corresponding COPS ticket ID.
+
 ### What is (not) a user-facing change?
 
 As stated above, any user-facing change between patch releases must be accompanied with a CHANGES.md modification. But what is a user-facing change, and what is not one? In most of the cases this is very easy to determine. Let's go through two prominent special cases:
