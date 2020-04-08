@@ -7,7 +7,7 @@
 
 * MWT, Soak, Tagging, Branch Creation, External Publishing
 
-## DC/OS 2.1 (External Publishing)
+## DC/OS 2.1
 
 * 2020-04-09 - DC/OS 2.1.0-beta3 - Created as Tag, and published for SOAK.
 * 2020-04-16 - DC/OS 2.1.0-beta3 - Mix Workload Tested.
