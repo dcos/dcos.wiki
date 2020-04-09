@@ -9,7 +9,7 @@
 
 ## DC/OS 2.1
 
-* 2020-04-09 - DC/OS 2.1.0-beta3 - Created as Tag, and published for SOAK.
+* 2020-04-08 - DC/OS 2.1.0-beta3 - Created as Tag, and published for SOAK.
 * 2020-04-16 - DC/OS 2.1.0-beta3 - Mix Workload Tested.
 * 2020-04-23 - DC/OS 2.1.0-beta4 - Created as Tag, Published for customer feedback
 * 2020-05-07 - DC/OS 2.1.0-beta5 - Created as Tag, Published for customer feedback
