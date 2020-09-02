@@ -10,13 +10,15 @@
 ## DC/OS 2.2
 
 * 2020-09-04 - DC/OS 2.2.0-alpha1 - Created as Tag and published for SOAK
+* 2020-09-07 - DC/OS 2.2.0-alpha1 - Soak update
 * 2020-09-10 - DC/OS 2.2.0-beta1 - Created as Tag and published for SOAK, Published for customer feedback
+* 2020-09-14 - DC/OS 2.2.0-beta1 - MWT1 dry run 20%
+* 2020-09-17 - DC/OS 2.2.0-beta1 - MWT1 50% capacity
 * 2020-09-17 - DC/OS 2.2.0-beta2 - Created as Tag and published for SOAK, Published for customer feedback
-* 2020-09-24 - DC/OS 2.2.0-beta2 - Mix Workload Tested
 * 2020-10-01 - DC/OS 2.2.0-beta3 - Created as Tag and published for SOAK, Published for customer feedback 
 * 2020-10-01 - *Release Branch DC/OS 2.2* - Available as new branch in dcos/dcos and dcos-enterprise
 * 2020-10-08 - DC/OS 2.2.0-rc1 - Created as Tag, Published for SOAK.
-* 2020-10-15 - DC/OS 2.2.0-rc1 - Mixed Workload Tested.
+* 2020-10-15 - DC/OS 2.2.0-rc1 - MWT2 100% capacity.
 * 2020-10-22 - DC/OS 2.2.0-rc2 - Created as Tag (Optional)
 * 2020-10-29 - DC/OS 2.2.0     - External Available GA.
 
