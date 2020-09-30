@@ -16,7 +16,7 @@
 * [ ] 2020-10-01 - DC/OS 2.2.0-beta1 - MWT1 50% capacity
 * [ ] 2020-10-08 - DC/OS 2.2.0-beta2 - Created as Tag and published for SOAK, Published for customer feedback
 * [ ] 2020-10-15 - DC/OS 2.2.0-rc1 - Created as Tag and published for SOAK, Published for customer feedback 
-* [ ] 2020-10-15 - *Release Branch DC/OS 2.2* - Available as new branch in dcos/dcos and dcos-enterprise
+* [ ] 2020-10-15 - *Release Branch DC/OS 2.2* - Available as new branch in dcos/dcos and dcos-enterprise - Code Freeze
 * [ ] 2020-10-22 - DC/OS 2.2.0-rc1 - MWT2 100% capacity.
 * [ ] 2020-10-27 - DC/OS 2.2.0-rc2 - Created as Tag (Optional)
 * [ ] 2020-10-29 - DC/OS 2.2.0     - External Available GA.
